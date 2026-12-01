@@ -12,19 +12,19 @@
 ---
 #### 👷 Check out what I'm currently working on
 
+- [socheatsok78/nixos-vma](https://github.com/socheatsok78/nixos-vma) - A collections of NixOS VMA for Proxmox (today)
 - [socheatsok78-lab/docker-hashicorp](https://github.com/socheatsok78-lab/docker-hashicorp) - A collections of HashiCorp container images built with a custom &#34;go-discover&#34; module. (2 days ago)
 - [socheatsok78/docker-caddy-prime](https://github.com/socheatsok78/docker-caddy-prime) - A customized Caddy tailored for @socheatsok78 (4 days ago)
 - [socheatsok78/docker-coredns-prime](https://github.com/socheatsok78/docker-coredns-prime) - A customized CoreDNS tailored for @socheatsok78 (5 days ago)
 - [socheatsok78/netbirdio-provisioner](https://github.com/socheatsok78/netbirdio-provisioner) - An automated provisioning service for Netbird self-hosted environments without using the getting-started.sh script. (1 week ago)
-- [socheatsok78/nur](https://github.com/socheatsok78/nur) - @socheatsok78&#39;s Nix User Repository (1 week ago)
 
 #### 👨‍💻 Repositories I created recently
 
+- [socheatsok78/nixos-vma](https://github.com/socheatsok78/nixos-vma) - A collections of NixOS VMA for Proxmox
 - [socheatsok78/arcane-marketplace](https://github.com/socheatsok78/arcane-marketplace) - A collections of Arcane Templates for Homelab / personal-use.
 - [socheatsok78/netbirdio-provisioner](https://github.com/socheatsok78/netbirdio-provisioner) - An automated provisioning service for Netbird self-hosted environments without using the getting-started.sh script.
 - [socheatsok78/docker-setup](https://github.com/socheatsok78/docker-setup) - A collections of Docker composes, k8s &amp; stacks for Homelab / personal-use.
 - [socheatsok78/nix-containers](https://github.com/socheatsok78/nix-containers) - A collections of Nix container images using BuildKit-Nix
-- [socheatsok78/gha-debug-docker](https://github.com/socheatsok78/gha-debug-docker) - Debugging GitHub Actions that use Docker containers
 
 #### 🚀 Latest releases I've contributed to
 
